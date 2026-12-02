@@ -1,0 +1,31 @@
+# Java compiled files
+*.class
+
+# Maven build files
+target/
+*.jar
+*.war
+*.ear
+
+# Build directories
+out/
+bin/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
