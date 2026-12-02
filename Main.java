@@ -17,5 +17,14 @@ public class Main {
                 s.id() + " - " + s.name() + " - " + s.marks()
             );
         }
+
+        // New feature
+        System.out.println("\nPASSED STUDENTS");
+
+        for (Student s : students) {
+            if (s.marks() >= 50) {
+                System.out.println(s.name() + " - " + s.marks());
+            }
+        }
     }
 }
