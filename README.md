@@ -15,7 +15,7 @@ This application uses Java records and collections to manage student information
 
 ## Application Status
 
-Advanced Version
+Advanced Professional Version
 
 ## Technologies Used
 
